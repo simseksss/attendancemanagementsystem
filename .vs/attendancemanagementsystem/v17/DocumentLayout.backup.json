@@ -1,0 +1,106 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Win10\\source\\repos\\attendancemanagementsystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{637AB433-7959-4B75-9BF7-B46FE61AA10E}|attendancemanagementsystem.csproj|c:\\users\\win10\\source\\repos\\attendancemanagementsystem\\pal\\forms\\formforgotpassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{637AB433-7959-4B75-9BF7-B46FE61AA10E}|attendancemanagementsystem.csproj|solutionrelative:pal\\forms\\formforgotpassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{637AB433-7959-4B75-9BF7-B46FE61AA10E}|attendancemanagementsystem.csproj|C:\\Users\\Win10\\source\\repos\\attendancemanagementsystem\\pal\\forms\\formforgotpassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{637AB433-7959-4B75-9BF7-B46FE61AA10E}|attendancemanagementsystem.csproj|solutionrelative:pal\\forms\\formforgotpassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{637AB433-7959-4B75-9BF7-B46FE61AA10E}|attendancemanagementsystem.csproj|C:\\Users\\Win10\\source\\repos\\attendancemanagementsystem\\pal\\user control\\usercontrolregister.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{637AB433-7959-4B75-9BF7-B46FE61AA10E}|attendancemanagementsystem.csproj|solutionrelative:pal\\user control\\usercontrolregister.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{637AB433-7959-4B75-9BF7-B46FE61AA10E}|attendancemanagementsystem.csproj|C:\\Users\\Win10\\source\\repos\\attendancemanagementsystem\\pal\\user control\\usercontrolregister.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{637AB433-7959-4B75-9BF7-B46FE61AA10E}|attendancemanagementsystem.csproj|solutionrelative:pal\\user control\\usercontrolregister.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{637AB433-7959-4B75-9BF7-B46FE61AA10E}|attendancemanagementsystem.csproj|C:\\Users\\Win10\\source\\repos\\attendancemanagementsystem\\pal\\forms\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{637AB433-7959-4B75-9BF7-B46FE61AA10E}|attendancemanagementsystem.csproj|solutionrelative:pal\\forms\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormForgotPassword.cs",
+              "DocumentMoniker": "C:\\Users\\Win10\\source\\repos\\attendancemanagementsystem\\PAL\\Forms\\FormForgotPassword.cs",
+              "RelativeDocumentMoniker": "PAL\\Forms\\FormForgotPassword.cs",
+              "ToolTip": "C:\\Users\\Win10\\source\\repos\\attendancemanagementsystem\\PAL\\Forms\\FormForgotPassword.cs",
+              "RelativeToolTip": "PAL\\Forms\\FormForgotPassword.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAIwBEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-12T10:29:49.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormForgotPassword.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\Win10\\source\\repos\\attendancemanagementsystem\\PAL\\Forms\\FormForgotPassword.cs",
+              "RelativeDocumentMoniker": "PAL\\Forms\\FormForgotPassword.cs",
+              "ToolTip": "C:\\Users\\Win10\\source\\repos\\attendancemanagementsystem\\PAL\\Forms\\FormForgotPassword.cs [Tasar\u0131m]",
+              "RelativeToolTip": "PAL\\Forms\\FormForgotPassword.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-12T10:29:47.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserControlRegister.cs",
+              "DocumentMoniker": "C:\\Users\\Win10\\source\\repos\\attendancemanagementsystem\\PAL\\User Control\\UserControlRegister.cs",
+              "RelativeDocumentMoniker": "PAL\\User Control\\UserControlRegister.cs",
+              "ToolTip": "C:\\Users\\Win10\\source\\repos\\attendancemanagementsystem\\PAL\\User Control\\UserControlRegister.cs",
+              "RelativeToolTip": "PAL\\User Control\\UserControlRegister.cs",
+              "ViewState": "AgIAABsCAAAAAAAAAAAswDkCAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-12T10:28:55.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserControlRegister.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\Win10\\source\\repos\\attendancemanagementsystem\\PAL\\User Control\\UserControlRegister.cs",
+              "RelativeDocumentMoniker": "PAL\\User Control\\UserControlRegister.cs",
+              "ToolTip": "C:\\Users\\Win10\\source\\repos\\attendancemanagementsystem\\PAL\\User Control\\UserControlRegister.cs [Tasar\u0131m]",
+              "RelativeToolTip": "PAL\\User Control\\UserControlRegister.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-12T10:28:53.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormMain.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\Win10\\source\\repos\\attendancemanagementsystem\\PAL\\Forms\\FormMain.cs",
+              "RelativeDocumentMoniker": "PAL\\Forms\\FormMain.cs",
+              "ToolTip": "C:\\Users\\Win10\\source\\repos\\attendancemanagementsystem\\PAL\\Forms\\FormMain.cs [Tasar\u0131m]",
+              "RelativeToolTip": "PAL\\Forms\\FormMain.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-12T10:10:42.888Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
